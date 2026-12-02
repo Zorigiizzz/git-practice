@@ -8,7 +8,7 @@
 
 - Project: Git Practice
 - Version: 1.0
-- Status: Initial
+- Status: In Progress
 
 ## 协作计划
 
