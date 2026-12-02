@@ -8,7 +8,11 @@
 
 - Project: Git Practice
 - Version: 1.0
+<<<<<<< HEAD
+- Status: Ready for review
+=======
 - Status: In Progress
+>>>>>>> origin/main
 
 ## 协作计划
 
